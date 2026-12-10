@@ -1,0 +1,45 @@
+name: islami_learning_app
+description: "A personal Islamic learning app built from supplied local assets."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/azkar.json
+    - assets/Suras List.txt
+    - assets/Suras/
+    - assets/Hadeeth/
+    - assets/images/islami_logo.png
+    - assets/images/welcome.png
+    - assets/images/welcome_start.png
+    - assets/images/reading.png
+    - assets/images/kabba.png
+    - assets/images/sebha_bg.png
+    - assets/images/sebha_header.png
+    - assets/images/SebhaBody 1.png
+    - assets/images/home_bg.png
+    - assets/images/radio_bg.png
+    - assets/images/time_bg.png
+    - assets/images/Hadeth_bg.png
+    - assets/Fonts/
+    - assets/Fonts/Amiri_Quran/
+  fonts:
+    - family: Janna
+      fonts:
+        - asset: assets/Fonts/Janna_LT_Bold.ttf
+    - family: Amiri
+      fonts:
+        - asset: assets/Fonts/Amiri_Quran/AmiriQuran-Regular.ttf
